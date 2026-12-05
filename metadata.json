@@ -1,0 +1,8 @@
+{
+  "name": "Remix Pharmacy Pro Management System",
+  "description": "A bilingual, all-in-one pharmacy software featuring automated stock, billing, expiry tracking, and comprehensive business reporting for medical stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
